@@ -1,0 +1,8 @@
+homepage: https://monolytics.app
+documentation: https://github.com/monolytics/monolytics-gtm-template#readme
+versions:
+  - sha: ebdd9e82ea13068c99bcba5364b262f16ee64656
+    changeNotes: |2
+      First release. Installs the Monolytics tracker with your domain code and
+      marks the install as made through Google Tag Manager. Recording follows
+      Google consent mode for analytics_storage.
