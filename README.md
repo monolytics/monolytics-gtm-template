@@ -1,9 +1,8 @@
 # Monolytics – Session Replay & Surveys (Google Tag Manager template)
 
 This tag template installs the [Monolytics](https://monolytics.app) tracker
-on a website through Google Tag Manager. Monolytics records sessions, builds
-heatmaps and shows surveys; the tracker sends what it collects to your
-Monolytics site.
+on a website through Google Tag Manager. Monolytics records sessions and shows
+surveys; the tracker sends what it collects to your Monolytics site.
 
 ## What the tag does
 

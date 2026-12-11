@@ -1,6 +1,10 @@
 homepage: https://monolytics.app
 documentation: https://github.com/monolytics/monolytics-gtm-template#readme
 versions:
+  - sha: PUBLIC_REPOSITORY_COMMIT
+    changeNotes: |2
+      The description names what Monolytics does: session recording and
+      surveys. No change to the tag's code, settings or permissions.
   - sha: ebdd9e82ea13068c99bcba5364b262f16ee64656
     changeNotes: |2
       First release. Installs the Monolytics tracker with your domain code and
