@@ -1,7 +1,7 @@
 homepage: https://monolytics.app
 documentation: https://github.com/monolytics/monolytics-gtm-template#readme
 versions:
-  - sha: PUBLIC_REPOSITORY_COMMIT
+  - sha: d7ded327beb1ae55877da6523c45c1f3a221bf33
     changeNotes: |2
       The description names what Monolytics does: session recording and
       surveys. No change to the tag's code, settings or permissions.
