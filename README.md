@@ -69,7 +69,7 @@ always loads the current tracker.
 
 ## Support
 
-Email support@monolytics.app or open an issue in this repository.
+Email support@monolytics.app.
 
 ## License
 
